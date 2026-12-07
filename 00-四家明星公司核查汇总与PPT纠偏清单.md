@@ -1,33 +1,31 @@
 # 四家明星公司业务现状核查汇总与 PPT 纠偏清单
 
-> **核查基准日期**：2026 年 12 月 4 日  
-> **核查对象**：`yolo-strategy-deck-2026.html` / `YOLO 企业级智能体：国际业态、中国现实与明星案例深研（15 页完整版）.pdf`（P3、P10–P15）  
-> **核查方式**：4 路独立研究员分别交叉核验各公司一手官网、官方博客、定价页、新闻稿（Business Wire / PR Newswire）及权威媒体与数据库（TechCrunch、Dealroom、PitchBook、Tracxn、Multiples.vc、Sacra 等）。
+> **核查基准日期**：2026 年 12 月 7 日（2026.12.7 纠偏：将原误析的 `Augment Code` 替换为供应链 AI 公司 **Augment / goaugment.com**，原 `Augment Code` 保留为 P10 四象限反面警示参照）  
+> **核查对象**：`yolo-strategy-deck-2026.html` / `YOLO 企业级智能体：国际业态、中国现实与明星案例深研（15 页完整版）.pdf`（P1、P10–P15）  
+> **核查方式**：独立研究员交叉核验各公司一手官网、官方博客、定价页、新闻稿（Business Wire / PR Newswire）及权威媒体与数据库（TechCrunch、FreightWaves、Transport Topics、Dealroom、PitchBook、Tracxn、Forge Global 等）。
 
 ---
 
-## 一、总体结论：战略方向基本成立，但 4 家公司均存在实质性事实偏差
+## 一、总体结论：重构成“2 横 × 2 纵”对称标杆 + 1 反面象限参照
 
-整份 PPT 对 4 家明星公司的**商业模式归类与对 YOLO 的核心战略映射方向大体成立**（例如：Glean 靠权限图谱切 CIO 预算、Dust 靠多人共享飞轮做团队留存、Augment Code 因模型原厂挤压最终将核心资产卖给 Harness、HappyRobot 靠实体脏活切口跑出独角兽）。
+将 P13 从误析的编程工具 `Augment Code` 替换为真正的供应链 AI 公司 **Augment（goaugment.com / Augie）** 后，整份 PPT 的明星案例演变为极对称的 **“2 家横向通用平台（Glean / Dust） vs. 2 家垂直实体双雄（Augment / HappyRobot）”**，同时在 **P10 二维象限图中保留 `Augment Code` 作为红色虚线反面警示气泡**，说明“脱离业务闭环的纯通用工具必遭模型原厂挤压并入平台”。
 
-但在**具体数据、时间线、产品现状与口径限定**上，4 家公司均存在需要立刻修正的偏差，其中包含 **2 处明显硬伤（HappyRobot 月吞吐量夸大 50%、产品演进时间线倒置）** 与 **多处非官方/过时数据混用及产品能力低估**：
-
-| 公司 | 总体准确度 | 最关键的硬伤 / 偏差（已同步修正至 HTML） | 2026 下半年最新产品与商业动态（重点标出） | 详细档案 |
+| 公司 | 战略角色 | 核心事实与关键纠偏（已同步至 HTML） | 2026 下半年最新产品与商业动态 | 详细档案 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Glean** | 中高（5 处偏差/过时） | ① **$380M ARR 非官宣**（系招聘帖抓取；官方口径为 2026.5 $300M / 2026.8–9 $350M+）；② **非“前 Rubrik 班底”**（仅 CEO 联创过 Rubrik，另 3 位来自 Google/Meta/Uber）；③ F 轮领投方为 **Wellington Management**；④ 使用率已升至 **45% wDAU/wMAU、6 次/日**；⑤ 已打破“纯直销”。 | **2026.8** 发布桌面端工作区 **Glean Tau**、**AI Gateway** 与 Glean:GO（Agent Identity/Scanning/Evals）；**2026.8–10** 推出全球伙伴网络并入驻 OpenAI / Claude Marketplace；**2026.10** GA **Glean for Data Analysis**（切入结构化数据）与 Headless 代码构建 Agent。 | [01-Glean-业务现状与事实核查.md](./01-Glean-业务现状与事实核查.md) |
-| **Dust** | 中（3 处关键偏差/滞后） | ① **严重低估 Frames**：PPT 称“仅是轻量交互卡片”已过时；② **定价口径遗漏**：€24/€120 为**年付不含税价**（月付 €30/€150），Business 计划限 ≤100 人、3 连接器/5 Spaces、无 BYOK；③ B 轮遗漏共同领投方 **Abstract**，团队扩至 118–186 人，2026 年初 ARR 已破 **$20M**。 | **2026.11.10** 上线 **Build apps with Frames**（支持**后端函数与持久化数据库**，可做轻量业务微应用）；2026 年密集推出 **Skills**（跨舰队复用）、**Sidekick**（对话式构建 Agent）、**Pods**（多人多 Agent 协作空间）及 Firefox 插件。 | [02-Dust-业务现状与事实核查.md](./02-Dust-业务现状与事实核查.md) |
-| **Augment Code** | 中高（5 处细节偏差） | ① **DXC“5 万开发者”口径夸大**：5 万人为 DXC 集团总研发人数，Augment 仅嵌入“部分关键项目”；② **Harness 收购为特定资产收购**（Cosmos/Auggie CLI/Context Engine）；③ **第 4 次改价始于 2026.6**（9 月补回 $20 档）；④ **Intent 已被 Cosmos 取代**；⑤ 2026.3.31 **仅非企业版**停用行内补全；⑥ $20M ARR 系低置信度第三方估算。 | **2026.8** 基于开源 Pi 重构 **Auggie CLI v2**（宣称成本比 Claude Code 低 53%）；**2026.10.8** 核心资产并入 **Harness**（Cosmos 更名 Harness Cosmos）；**2026.11.17** 上线 **Anthropic Claude Linked Billing**（关联计费）；**2026.12.1** 集成 **AWS Bedrock** 与运维工作流。 | [03-Augment-Code-业务现状与事实核查.md](./03-Augment-Code-业务现状与事实核查.md) |
-| **HappyRobot** | 中（2 处硬伤 + 多处泛化） | ① **月吞吐量夸大 50%**：官网实为 **1,000 万+/月（10M+）**，非 1,500 万+/月；② **时间线倒置**：ESI/Prisma/Surface 均诞生于 2026 下半年，非 2025 B 轮产物；③ **总部在旧金山**（非马德里/纽约），员工已达 **258 人**；④ 8 大行业漏**金融、零售**；⑤ “5×”指营收增速（NDR >150%），“70%+ 自主 / 9.4 CSAT”限客服，“降本 75%”限排期/线索场景。 | **2026.8.4** 官宣 C 轮 $150M（$1.2B）并提出 **ESI**；**2026.9–10** 推出节点级低成本模型路由；**2026.10.20** 发布 **Prisma**（自然语言“平台总管”）；**2026.11.18** 发布 **Surface**（录屏+追问式流程发现工具）；**2026.11** 48h 连签 3 单 $6.2M；**2026.12.1** 引入首位 CRO Paul Ohls 冲刺 $100M ARR。 | [04-HappyRobot-业务现状与事实核查.md](./04-HappyRobot-业务现状与事实核查.md) |
+| **Glean** | 横向 CIO 治理标杆 | ① 官方口径 **$350M+ ARR**（$380M 系招聘帖非官宣）；② 非“前 Rubrik 班底”（仅 CEO 联创过 Rubrik）；③ F 轮领投方为 **Wellington Management**；④ 使用率 **45% wDAU/wMAU、6 次/日**；⑤ 已打破“纯直销”。 | **2026.8** 发布桌面端 **Glean Tau**、**AI Gateway** 与 Glean:GO；**2026.8–10** 建全球伙伴网络并入驻 OpenAI/Claude Marketplace；**2026.10** GA **Glean for Data Analysis**。 | [01-Glean-业务现状与事实核查.md](./01-Glean-业务现状与事实核查.md) |
+| **Dust** | 横向多人协作标杆 | ① **2026.11 Frames 已支持后端函数与持久化数据库**，不可再称其仅是轻量卡片；② €24/€120 为**年付不含税价**（月付 €30/€150），Business 限 ≤100 人/3 连接器/无 BYOK；③ B 轮共同领投 **Abstract**，ARR 破 **$20M**。 | **2026.11.10** 上线 **Build apps with Frames**（微应用跃迁）；2026 年密集推出 **Skills**、**Sidekick**、**Pods** 及 Firefox 插件。 | [02-Dust-业务现状与事实核查.md](./02-Dust-业务现状与事实核查.md) |
+| **Augment（供应链 / Augie）** | **垂直纵深标杆（新替换 P13）** | ① 2024 创立（前 Deliverr CEO Harish Abbott 班底），旧金山总部，**160+ 人（110+ 北美工程师）**；② 累计融资 **$210M**（估值与 ARR 未官宣；Forge 估 $599M）；③ 最新口径 **$100B 货运 FUM + $160B 分销营收**（均为客户体量加总，修正官网旧值 $32B/$51B）；④ **Augie 按工作流结果计费不限席位，但 Knowledge Hub 按席位计费**；⑤ **SOC 1 Type I + SOC 2 Type II**。 | **2026.02** 发布货运本体论 **Knowledge Hub**；**2026.04** 收购 **Merlin** 切入 $8T 批发分销；**2026.08–09** 获 McLeod 认证 + Browser Tasks；**2026.12.01** 完成 **$100M B 轮**（Generation 领投），2026 营收 **20×**，推出 **10 个工作日上线承诺（逾期赔 $10,000 + 首 30 天免费）**。 | [05-Augment-供应链-业务现状与事实核查.md](./05-Augment-供应链-业务现状与事实核查.md) |
+| **HappyRobot** | **垂直破圈标杆（物流双雄对照 P14）** | ① 官网月吞吐量实为 **1,000 万+/月**（修正原 1,500 万夸大）；② **ESI / Prisma / Surface** 均属 2026 H2 新品；③ 总部在**旧金山**、员工 **258 人**；④ 8 大行业补齐**金融、零售**；⑤ “5×”指 B 轮后营收增速（NDR >150%）。 | **2026.08.04** C 轮 $150M（$1.2B）提出 **ESI**；**2026.10.20** 发布 **Prisma**；**2026.11.18** 发布 **Surface** 流程发现；**2026.11** 48h 连签 $6.2M；**2026.12.01** 引入首位 CRO 冲刺 $100M ARR。 | [04-HappyRobot-业务现状与事实核查.md](./04-HappyRobot-业务现状与事实核查.md) |
+| **Augment Code** *(象限反面参照)* | **P10 四象限反面警示气泡** | 保留作为左下象限“纯通用工具脱离闭环遭模型原厂挤压”的活教材：2026.10.08 特定核心资产（Cosmos/Auggie CLI/Context Engine）被 **Harness** 收购；2 年 4 次改价并迅速接入 Anthropic Linked Billing。 | **2026.10.08** 核心资产并入 Harness；**2026.11–12** 上线 Anthropic Linked Billing 与 AWS Bedrock 集成。 | [03-Augment-Code-业务现状与事实核查.md](./03-Augment-Code-业务现状与事实核查.md) |
 
 ---
 
 ## 二、对 YOLO 战略判断的实质影响评估
 
-1. **核心战略大方向无需推翻**：
-   - **Glean**：即便 2026.10 推出 `Glean for Data Analysis` 切入结构化数据，其底层仍围绕欧美云数仓（Snowflake/Databricks/Salesforce），对中国国产 ERP 脏表治理与独立全栈应用交付没有直接替代性。
-   - **Augment Code**：被 Harness 收购核心资产、以及并入后立刻推出 Anthropic Linked Billing（关联计费）与 AWS Bedrock 集成，**进一步印证**了 PPT“脱离交付闭环的纯通用工具必遭原厂挤压、必须通过 BYOK/关联计费解耦 Token 风险”的核心判断。
-   - **HappyRobot**：虽然吞吐量与部分 ROI 口径被 PPT 夸大/泛化，但其从货运 check-calls 切入、拿下 150+ 大企、NDR >150%、48 小时连签 $6.2M 大单、向 $100M ARR 冲刺的事实完全成立，依然是 YOLO 最具参考价值的“实体脏活切口”标杆。同时，HappyRobot 推出 **Surface（流程发现）**与**低成本模型路由**以缓解 FDE 实施与毛利压力，也反向印证了 YOLO 强调“行业 MDL 模板压缩交付周期”的生死线判断。
-
-2. **唯一需要重新校准的竞品对比话术（Dust Frames vs. YOLO Sites）**：
-   - PPT 第 12 页原称“Dust 的 Frames 仅是轻量交互卡片；YOLO Sites 完胜”，这一对比在 **2026 年 11 月 10 日之后已不再准确**。Dust Frames 现已支持**后端函数与持久化数据库**，能够构建轻量全栈微应用。
-   - **修正后的差异化定位**：YOLO Sites 相对于 Dust Frames 的真正护城河不再是“有没有后端和数据库”，而是**“直连国产 ERP 核心库（MDL 语义层）+ 实时继承企业组织与行列级数据权限（Mandatory/Grant）+ 独立 PG/OSS 宿主与私有化/BYOK 部署”**。
+1. **“物流双雄对照（Augment vs. HappyRobot）”为 YOLO 提供了最精准的阶段节奏参照**：
+   - **Augment（单行业纵深派）**与 **HappyRobot（切口横向破圈派）**累计融资均为 ~$2.1 亿，却走出截然不同的打法：Augment 拒绝泛化，靠 **Knowledge Hub 行业本体论 + 自然语言 SOP 转工作流 + 10 天上线对赌**把单行业做深做厚（从货运纵向打通批发分销），2026 营收暴涨 20×；HappyRobot 则从货运电话高频痛点切口横向复制到 8 大实体行业。
+   - 对 2–3 人核心研发团队的 YOLO 而言，**短期更应学 Augment 的“纵深克制 + 本体论语义层（MDL）+ 极速上线承诺（2–3 天）”**，先在跨系统经营分析与 Sites 轻量二开打穿 3 家标杆，中期再借实施商渠道复制扩面。
+2. **反面警示与定价底线依然完整保留**：
+   - **Augment Code** 留在 P10 四象限作为反面警示气泡，持续提醒团队“不做脱离交付闭环的纯通用工具”；同时 Augment（供应链）的 **Pay for Outcomes（不限席位按结果计费）** 与 Augment Code 的 **Linked Billing** 共同印证了 YOLO 跳过“¥98/席”死亡区、坚持 **“基础年费（¥5–15W）+ BYOK”** 的正确性。
+3. **竞品差异化口径保持精准（Dust Frames vs. YOLO Sites）**：
+   - 面对 2026.11 已支持后端函数与持久化数据库的 Dust Frames，YOLO Sites 的真正护城河在于 **“直连多源异构业务库（MDL 语义层）+ 实时继承企业组织与行列级数据权限（Mandatory/Grant）+ 独立 PG/OSS 宿主与私有化/BYOK 部署”**。
